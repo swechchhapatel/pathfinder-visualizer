@@ -43,8 +43,7 @@ pathfinding-visualizer/
 ├── index.html          # Main HTML structure
 ├── style.css           # All styling and animations
 ├── script.js           # Algorithm implementations and app logic
-├── README.md           # Project documentation (this file)
-└── LICENSE             # MIT License file
+└── README.md           # Project documentation (this file)
 ```
 
 ---
@@ -90,25 +89,25 @@ pathfinding-visualizer/
 
 ## Algorithm Implementations
 
-#### Breadth-First Search (BFS)
+#### 1. Breadth-First Search (BFS)
 - Explores nodes level by level
 - **Guarantees** shortest path in unweighted graphs
 - Uses a queue data structure
 - Time Complexity: O(V + E)
 
-#### Depth-First Search (DFS)
+#### 2. Depth-First Search (DFS)
 - Explores as far as possible along each branch
 - **Does NOT guarantee** shortest path
 - Uses a stack data structure
 - Time Complexity: O(V + E)
 
-#### Dijkstra's Algorithm
+#### 3. Dijkstra's Algorithm
 - Always picks the node with smallest distance
 - **Guarantees** shortest path (works with weighted graphs)
 - Uses a priority queue approach
 - Time Complexity: O(V²) or O(E log V) with heap
 
-#### A* Search Algorithm
+#### 4. A* Search Algorithm
 - Uses heuristic (Manhattan distance) to guide search
 - **Guarantees** shortest path with admissible heuristic
 - More efficient than Dijkstra for goal-directed search
@@ -121,13 +120,13 @@ pathfinding-visualizer/
 | Algorithm | Shortest Path | Speed | Memory | Use Case |
 |-----------|--------------|-------|---------|----------|
 | **BFS** |  Yes | Medium | High | Unweighted graphs |
-| **DFS** | ❌ No | Fast | Low | Graph traversal, not pathfinding |
+| **DFS** | No | Fast | Low | Graph traversal, not pathfinding |
 | **Dijkstra** |  Yes | Slow | Medium | Weighted graphs, no heuristic |
 | **A*** |  Yes | Fast | Medium | Goal-directed search, best overall |
 
 ---
 
-## 🔮 Future Enhancements
+## Future Enhancements
 
 - [ ] Add more algorithms
 - [ ] Implement weighted graphs (different terrain costs)
