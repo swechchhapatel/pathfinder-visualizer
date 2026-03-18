@@ -5,10 +5,10 @@ An interactive website to visualize popular pathfinding algorithms in real time.
 ---
 
 ### Main Interface
-![Main Interface - Grid View](screenshot-main.png)
+<img src="screenshot-main.png" alt="Main Interface - Grid View" style="width:70%; height:auto;">
 
 ### Algorithm Visualization
-![A* Algorithm in Action](screenshot-astar.png)
+<img src="screenshot-astar.png" alt="A* Algorithm in Action" style="width:70%; height:auto;">
 
 ---
 
