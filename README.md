@@ -140,4 +140,23 @@ pathfinding-visualizer/
 
 ---
 
+## ✦ Contribution
+
+Contributions are welcome and appreciated! 
+
+If you'd like to improve this project, please follow these steps:
+
+1. Fork the repository
+2. Create a new branch  
+   ```bash
+   git checkout -b feature/your-feature-name
+   ```
+3. Make changes and commit
+   ```bash
+   git commit -m "Add: your message"
+   ```
+4. Push to your branch and open a Pull Request
+ 
+---
+
 **Made with ❤️**
