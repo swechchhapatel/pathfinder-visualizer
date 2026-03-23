@@ -1,5 +1,10 @@
 # Pathfinding Algorithm Visualizer
 
+![HTML](https://img.shields.io/badge/HTML-5-orange)
+![CSS](https://img.shields.io/badge/CSS-3-blue)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow)
+[![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
+
 An interactive website to visualize popular pathfinding algorithms in real time. Analyse how BFS, DFS, Dijkstra's, and A* algorithms explore a grid to find the shortest path between two points.
 
 ---
@@ -12,7 +17,7 @@ An interactive website to visualize popular pathfinding algorithms in real time.
 
 ---
 
-## Key Features
+## ✦ Key Features
 
 -  **4 Classic Algorithms**: BFS, DFS, Dijkstra's, and A* Search
 -  **Real-time Visualization**: Watch algorithms explore the grid step-by-step
@@ -25,7 +30,7 @@ An interactive website to visualize popular pathfinding algorithms in real time.
 
 ---
 
-## Technologies Used
+## ✦ Technologies Used
 
 | Technology | Purpose |
 |------------|---------|
@@ -35,7 +40,7 @@ An interactive website to visualize popular pathfinding algorithms in real time.
 
 ---
 
-## File Structure
+## ✦ File Structure
 
 ```
 pathfinding-visualizer/
@@ -48,9 +53,9 @@ pathfinding-visualizer/
 
 ---
 
-### Installation & Setup
+### ✦ Installation & Setup
 
-#### Method 1: Download and Run Locally
+#### ∘ Method 1: Download and Run Locally
 
 1. **Clone the repository**
    ```bash
@@ -64,7 +69,7 @@ pathfinding-visualizer/
 
 3. **Start visualizing!**
 
-#### Method 2: Use with Live Server (Recommended for Development)
+#### ∘ Method 2: Use with Live Server (Recommended for Development)
 
 1. **Install Live Server** (VS Code extension or npm package)
    ```bash
@@ -87,7 +92,7 @@ pathfinding-visualizer/
 
 ---
 
-## Algorithm Implementations
+## ✦ Algorithm Implementations
 
 #### 1. Breadth-First Search (BFS)
 - Explores nodes level by level
@@ -115,7 +120,7 @@ pathfinding-visualizer/
 
 ---
 
-### Algorithm Comparison
+### ✦ Algorithm Comparison
 
 | Algorithm | Shortest Path | Speed | Memory | Use Case |
 |-----------|--------------|-------|---------|----------|
@@ -126,7 +131,7 @@ pathfinding-visualizer/
 
 ---
 
-## Future Enhancements
+## ✦ Future Enhancements
 
 - [ ] Add more algorithms
 - [ ] Implement weighted graphs (different terrain costs)
