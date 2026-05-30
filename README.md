@@ -59,7 +59,7 @@ pathfinding-visualizer/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/pathfinding-visualizer.git
+   git clone https://github.com/swechchhapatel/pathfinding-visualizer.git
    cd pathfinding-visualizer
    ```
 
